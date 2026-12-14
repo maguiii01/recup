@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f8;
+    color: #333;
+}
+
+header {
+    background-color: #263c73;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.formulario, .contador {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #263c73;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #3656a3;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 4px;
+}
+
+button:hover {
+    background-color: #203b7b;
+}
+
+.contador {
+    text-align: center;
+}
+
+#resultado {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+    border-top: 5px solid #3656a3;
+}
+
+.tarjeta h3 {
+    color: #263c73;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    margin-bottom: 10px;
+}
+
+.instalada {
+    color: green;
+    font-weight: bold;
+}
+
+.no-instalada {
+    color: #d35454;
+    font-weight: bold;
+}
+
+.eliminar {
+    background-color: #d94343;
+}
+
+.eliminar:hover {
+    background-color: #a92727;
+}

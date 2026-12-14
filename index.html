@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Software</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Tienda de Software</h1>
+        <p>Administrá tus aplicaciones</p>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+            <h2>Agregar aplicación</h2>
+
+            <form id="formulario">
+                <input type="text" id="nombre"
+                    placeholder="Nombre de la aplicación" required>
+
+                <input type="text" id="desarrollador"
+                    placeholder="Desarrollador" required>
+
+                <input type="number" id="tamano"
+                    placeholder="Tamaño en MB" min="0.01"
+                    step="0.01" required>
+
+                <button type="submit">Agregar aplicación</button>
+            </form>
+        </section>
+
+        <section class="contador">
+            <h2>Aplicaciones instaladas</h2>
+            <button id="contar">Contar instaladas</button>
+            <p id="resultado">Aplicaciones instaladas: 0</p>
+        </section>
+
+        <section>
+            <h2>Mis aplicaciones</h2>
+            <div id="contenedor" class="contenedor">
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
